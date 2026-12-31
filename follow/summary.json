@@ -1,0 +1,339 @@
+{
+  "nominal": {
+    "n": 500,
+    "baseline": 500,
+    "aligned": 500,
+    "gained": 0,
+    "lost": 0,
+    "by_task": {
+      "airpods_insertion": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      },
+      "cube_turn": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      },
+      "jepa": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      },
+      "jepa_perturbation": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      },
+      "marker_insertion": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "change_pp": 0.0,
+    "ci95_pp": [
+      0.0,
+      0.0
+    ],
+    "mcnemar_p": 1
+  },
+  "2mm": {
+    "n": 500,
+    "baseline": 471,
+    "aligned": 500,
+    "gained": 29,
+    "lost": 0,
+    "by_task": {
+      "airpods_insertion": {
+        "n": 100,
+        "baseline": 83,
+        "aligned": 100,
+        "gained": 17,
+        "lost": 0
+      },
+      "cube_turn": {
+        "n": 100,
+        "baseline": 88,
+        "aligned": 100,
+        "gained": 12,
+        "lost": 0
+      },
+      "jepa": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      },
+      "jepa_perturbation": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      },
+      "marker_insertion": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "change_pp": 5.8,
+    "ci95_pp": [
+      4.0,
+      7.8
+    ],
+    "mcnemar_p": 3.725290298461914e-09
+  },
+  "5mm": {
+    "n": 500,
+    "baseline": 262,
+    "aligned": 494,
+    "gained": 232,
+    "lost": 0,
+    "by_task": {
+      "airpods_insertion": {
+        "n": 100,
+        "baseline": 49,
+        "aligned": 100,
+        "gained": 51,
+        "lost": 0
+      },
+      "cube_turn": {
+        "n": 100,
+        "baseline": 73,
+        "aligned": 94,
+        "gained": 21,
+        "lost": 0
+      },
+      "jepa": {
+        "n": 100,
+        "baseline": 18,
+        "aligned": 100,
+        "gained": 82,
+        "lost": 0
+      },
+      "jepa_perturbation": {
+        "n": 100,
+        "baseline": 25,
+        "aligned": 100,
+        "gained": 75,
+        "lost": 0
+      },
+      "marker_insertion": {
+        "n": 100,
+        "baseline": 97,
+        "aligned": 100,
+        "gained": 3,
+        "lost": 0
+      }
+    },
+    "change_pp": 46.4,
+    "ci95_pp": [
+      43.0,
+      49.8
+    ],
+    "mcnemar_p": 2.897817305224548e-70
+  },
+  "8mm": {
+    "n": 500,
+    "baseline": 110,
+    "aligned": 489,
+    "gained": 380,
+    "lost": 1,
+    "by_task": {
+      "airpods_insertion": {
+        "n": 100,
+        "baseline": 28,
+        "aligned": 99,
+        "gained": 72,
+        "lost": 1
+      },
+      "cube_turn": {
+        "n": 100,
+        "baseline": 27,
+        "aligned": 90,
+        "gained": 63,
+        "lost": 0
+      },
+      "jepa": {
+        "n": 100,
+        "baseline": 1,
+        "aligned": 100,
+        "gained": 99,
+        "lost": 0
+      },
+      "jepa_perturbation": {
+        "n": 100,
+        "baseline": 1,
+        "aligned": 100,
+        "gained": 99,
+        "lost": 0
+      },
+      "marker_insertion": {
+        "n": 100,
+        "baseline": 53,
+        "aligned": 100,
+        "gained": 47,
+        "lost": 0
+      }
+    },
+    "change_pp": 75.8,
+    "ci95_pp": [
+      72.4,
+      79.0
+    ],
+    "mcnemar_p": 1.5511900509673248e-112
+  },
+  "tilt": {
+    "n": 500,
+    "baseline": 239,
+    "aligned": 429,
+    "gained": 192,
+    "lost": 2,
+    "by_task": {
+      "airpods_insertion": {
+        "n": 100,
+        "baseline": 47,
+        "aligned": 70,
+        "gained": 25,
+        "lost": 2
+      },
+      "cube_turn": {
+        "n": 100,
+        "baseline": 75,
+        "aligned": 81,
+        "gained": 6,
+        "lost": 0
+      },
+      "jepa": {
+        "n": 100,
+        "baseline": 8,
+        "aligned": 90,
+        "gained": 82,
+        "lost": 0
+      },
+      "jepa_perturbation": {
+        "n": 100,
+        "baseline": 9,
+        "aligned": 88,
+        "gained": 79,
+        "lost": 0
+      },
+      "marker_insertion": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "change_pp": 38.0,
+    "ci95_pp": [
+      35.0,
+      41.0
+    ],
+    "mcnemar_p": 1.5067463295490734e-54
+  },
+  "slip": {
+    "n": 200,
+    "baseline": 44,
+    "aligned": 200,
+    "gained": 156,
+    "lost": 0,
+    "by_task": {
+      "jepa": {
+        "n": 100,
+        "baseline": 20,
+        "aligned": 100,
+        "gained": 80,
+        "lost": 0
+      },
+      "jepa_perturbation": {
+        "n": 100,
+        "baseline": 24,
+        "aligned": 100,
+        "gained": 76,
+        "lost": 0
+      }
+    },
+    "change_pp": 78.0,
+    "ci95_pp": [
+      72.0,
+      83.5
+    ],
+    "mcnemar_p": 2.1895288505075267e-47
+  },
+  "5mm_held": {
+    "n": 200,
+    "baseline": 200,
+    "aligned": 200,
+    "gained": 0,
+    "lost": 0,
+    "by_task": {
+      "jepa": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      },
+      "jepa_perturbation": {
+        "n": 100,
+        "baseline": 100,
+        "aligned": 100,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "change_pp": 0.0,
+    "ci95_pp": [
+      0.0,
+      0.0
+    ],
+    "mcnemar_p": 1
+  },
+  "slip_held": {
+    "n": 200,
+    "baseline": 44,
+    "aligned": 200,
+    "gained": 156,
+    "lost": 0,
+    "by_task": {
+      "jepa": {
+        "n": 100,
+        "baseline": 20,
+        "aligned": 100,
+        "gained": 80,
+        "lost": 0
+      },
+      "jepa_perturbation": {
+        "n": 100,
+        "baseline": 24,
+        "aligned": 100,
+        "gained": 76,
+        "lost": 0
+      }
+    },
+    "change_pp": 78.0,
+    "ci95_pp": [
+      72.0,
+      83.5
+    ],
+    "mcnemar_p": 2.1895288505075267e-47
+  }
+}
